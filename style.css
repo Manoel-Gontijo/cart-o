@@ -1,0 +1,40 @@
+/* Fundo azul marinho */
+body {
+  background-color: #0b1d3a;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Imagem de perfil */
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #d4af37; /* dourado */
+}
+
+/* Texto dourado */
+.text-gold {
+  color: #d4af37;
+}
+
+/* Botões personalizados */
+.btn-custom {
+  background-color: #d4af37;
+  color: #0b1d3a;
+  font-weight: bold;
+  border-radius: 30px;
+  padding: 12px;
+  transition: 0.3s;
+}
+
+.btn-custom:hover {
+  background-color: #b9972e;
+  color: white;
+}
+
+/* Estilo para imagens do carrossel */
+.carousel-inner img {
+  border-radius: 15px;
+  border: 3px solid #d4af37; /* dourado */
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
